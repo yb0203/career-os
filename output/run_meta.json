@@ -2,13 +2,10 @@
  "scanned": [
   "arbeitnow",
   "ats",
-  "consider",
   "cutshort",
   "getro",
   "himalayas",
   "hn_whoishiring",
-  "instahyre",
-  "jobgether",
   "jobicy",
   "linkedin",
   "remoteok",
@@ -21,6 +18,9 @@
   "yc"
  ],
  "failed": [
+  "consider",
+  "instahyre",
+  "jobgether",
   "themuse"
  ]
 }
