@@ -1,6 +1,6 @@
 # Daily job digest — 2026-12-26
 
-Scanned **14,614** live postings from **16** sources → **281** passed every gate (46 P0, 193 P1, 42 P2). 0 dead links removed.
+Scanned **14,616** live postings from **16** sources → **281** passed every gate (46 P0, 199 P1, 36 P2). 0 dead links removed.
 
 | Pri | Score | Lane | Company | Role | Location | Posted | Source |
 |---|---|---|---|---|---|---|---|
@@ -21,11 +21,15 @@ Scanned **14,614** live postings from **16** sources → **281** passed every ga
 | P0 | 84 | ai_pm | Weekday Partner Network | [Technical Product Manager](https://jobs.weekday.works/weekday-partner-network-technical-product-manager-17fdec) | India, IN | 2026-12-21 | weekday |
 | P0 | 84 | ai_pm | Meesho | [Product Manager II - Ranking](https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9) | Bangalore, Karnataka | 2026-12-16 | lever |
 | P0 | 84 | ai_pm | Meesho | [Product Manager II](https://jobs.lever.co/meesho/e184b67a-5aad-4a55-b27d-9d9c1ee4f83b) | Bangalore, Karnataka | 2026-12-14 | lever |
+| P0 | 83 | ai_pm | IndiaMART InterMESH Limited | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-indiamart-intermesh-limited-4500594884) | Noida, Uttar Pradesh, India | 2026-12-26 | linkedin |
+| P0 | 83 | ai_pm | Cradlewise | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-cradlewise-4505292225) | Bengaluru, Karnataka, India | 2026-12-26 | linkedin |
+| P0 | 83 | ai_pm | CodeRound AI | [Product Manager (Consumer tech)](https://in.linkedin.com/jobs/view/product-manager-consumer-tech-at-coderound-ai-4506399230) | India | 2026-12-26 | linkedin |
+| P0 | 83 | ai_pm | TerraTern | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-terratern-4505291053) | Bengaluru, Karnataka, India | 2026-12-26 | linkedin |
+| P0 | 83 | growth_strategy | Uniq You- AI+Fashion (in Stealth mode) | [Founder's Office(Performance + Lifecycle marketing)](https://in.linkedin.com/jobs/view/founder-s-office-performance-%2B-lifecycle-marketing-at-uniq-you-ai%2Bfashion-in-stealth-mode-4504708126) | Bangalore Urban, Karnataka, India | 2026-12-26 | linkedin |
 | P0 | 83 | ai_pm | Fam | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-fam-4505248389) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
-| P0 | 83 | ai_pm | Techcanopy Software Labs | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-techcanopy-software-labs-4505219858) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
 | P0 | 83 | ai_pm | Levi Strauss & Co. | [Associate Product Manager - Sizing](https://in.linkedin.com/jobs/view/associate-product-manager-sizing-at-levi-strauss-co-4497140165) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
-| P0 | 83 | ai_pm | Guidewire Software | [Product Manager, Data Platform (Data Access & Integration)](https://in.linkedin.com/jobs/view/product-manager-data-platform-data-access-integration-at-guidewire-software-4490099137) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
 | P0 | 83 | ai_pm | Bottomline | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-bottomline-4498282818) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
+| P0 | 83 | ai_pm | Guidewire Software | [Product Manager, Data Platform (Data Access & Integration)](https://in.linkedin.com/jobs/view/product-manager-data-platform-data-access-integration-at-guidewire-software-4490099137) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
 | P0 | 83 | ai_pm | Razorpay | [Product Manager II - AI](https://in.linkedin.com/jobs/view/product-manager-ii-ai-at-razorpay-4506338596) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
 | P0 | 83 | growth_strategy | Kuku Fm | [Product Manager - Growth & Monetization](https://app.pyjamahr.com/careers?company=Kuku+FM&job_id=446540&company_uuid=8B92017E1E&utm_source=DIRECT&source=DIRECT&isHeaderVisible=undefined) | Bengaluru, Karnataka, India | 2026-12-24 | getro |
 | P0 | 83 | ai_pm | TalentXO | [Associate Product Manager](https://in.linkedin.com/jobs/view/associate-product-manager-at-talentxo-4506137769) | Bengaluru, Karnataka, India | 2026-12-24 | linkedin |
@@ -38,11 +42,7 @@ Scanned **14,614** live postings from **16** sources → **281** passed every ga
 | P0 | 83 | ai_pm | ComplySec360™ by ENGAIZ | [Technical Product Manager – Agentic AI](https://in.linkedin.com/jobs/view/technical-product-manager-%E2%80%93-agentic-ai-at-complysec360%E2%84%A2-by-engaiz-4505204750) | Bengaluru, Karnataka, India | 2026-12-24 | linkedin |
 | P0 | 83 | growth_strategy | bluSwap® | [Program Manager- Founder's Office](https://in.linkedin.com/jobs/view/program-manager-founder-s-office-at-bluswap%C2%AE-4504966525) | Bengaluru, Karnataka, India | 2026-12-24 | linkedin |
 | P0 | 83 | growth_strategy | CleanStart | [Business Associate, Founder's Office](https://in.linkedin.com/jobs/view/business-associate-founder-s-office-at-cleanstart-4506171413) | Bengaluru, Karnataka, India | 2026-12-24 | linkedin |
-| P0 | 83 | growth_strategy | Com Olho | [Founders Office](https://in.linkedin.com/jobs/view/founders-office-at-com-olho-4504990680) | Gurugram, Haryana, India | 2026-12-24 | linkedin |
 | P0 | 83 | ai_pm | BrowserStack | [Associate Technical Program Manager](https://remoteOK.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479) | Asia | 2026-12-23 | remoteok |
-| P0 | 83 | ai_pm | ASTRA by Czar Securities | [Product Manager](https://jobs.getastra.com/jobs/Careers/91259000012641163/Product-Manager?source=CareerSite) | Bengaluru, Karnataka, India | 2026-12-23 | getro |
-| P0 | 83 | ai_pm | Buildxpartners | [Product Manager](https://jobs.weekday.works/buildxpartners-product-manager) | Pune, Maharashtra, India, IN | 2026-12-23 | weekday |
-| P0 | 83 | ai_pm | Arcesium | [Product Lead (Fund & Investment Accounting)](https://job-boards.greenhouse.io/arcesiumllc/jobs/5332917007) | Bengaluru; Gurugram; Hyderabad | 2026-12-23 | greenhouse |
 | P0 | 83 | ai_pm | Paytm | [Product Management - Lending Product. | Experience : 4 -7 yrs](https://jobs.lever.co/paytm/d472ed24-43e2-4ca5-99b4-bbe919f006e8) | Bangalore, Karnataka | 2026-12-17 | lever |
 | P0 | 83 | growth_strategy | Omnepat Enterprises Pvt Ltd | [Business Analyst](https://unstop.com/jobs/business-analyst-omnepat-enterprises-pvt-ltd-1862674) | Remote, India | 2026-12-14 | unstop |
 | P0 | 82 | ai_pm | Microsoft | [Product Management](https://unstop.com/jobs/product-management-microsoft-1873293) | Bangalore, Hyderabad | 2026-12-22 | unstop |
@@ -58,39 +58,42 @@ Scanned **14,614** live postings from **16** sources → **281** passed every ga
 | P1 | 79 | ai_pm | Tap Invest | [Associate Product Manager](https://cutshort.io/job/Associate-Product-Manager-Bengaluru-Bangalore-Tap-Invest-Qbq0Latl) | Bengaluru (Bangalore) | ? | cutshort |
 | P1 | 79 | ai_pm | Staffnixcom | [Product Manager (Order-to-cash, Fintech](https://cutshort.io/job/Product-Manager-Order-to-cash-Fintech-Bengaluru-Bangalore-Staffnixcom-p5unBgB3) | Bengaluru (Bangalore) | ? | cutshort |
 | P1 | 79 | ai_pm | Staffnixcom | [Product Manager (Product company)](https://cutshort.io/job/Product-Manager-Product-company-Bengaluru-Bangalore-Staffnixcom-fyzgQIwe) | Bengaluru (Bangalore) | ? | cutshort |
+| P1 | 78 | ai_pm | Kaufman Rossin | [Hybrid Scrum Master & Product Owner](https://in.linkedin.com/jobs/view/hybrid-scrum-master-product-owner-at-kaufman-rossin-4456727852) | Bengaluru, Karnataka, India | 2026-12-26 | linkedin |
+| P1 | 78 | growth_strategy | Swish | [Strategy Manager - Category](https://in.linkedin.com/jobs/view/strategy-manager-category-at-swish-4505268748) | Bengaluru, Karnataka, India | 2026-12-26 | linkedin |
+| P1 | 78 | growth_strategy | Corenza for Marketers | [Growth Manager](https://in.linkedin.com/jobs/view/growth-manager-at-corenza-for-marketers-4506394552) | Noida, Uttar Pradesh, India | 2026-12-26 | linkedin |
 | P1 | 78 | growth_strategy | Swiggy | [Growth Manager I](https://jobs.smartrecruiters.com/SWIGGY/6000000001673705) | Ahmedabad, Gujarat, India | 2026-12-25 | getro |
 | P1 | 78 | ai_pm | Siemens Healthineers | [Product Owner (Data Domain)](https://in.linkedin.com/jobs/view/product-owner-data-domain-at-siemens-healthineers-4506323948) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
 | P1 | 78 | ai_pm | Kobie | [Product Owner](https://in.linkedin.com/jobs/view/product-owner-at-kobie-4480773716) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
 | P1 | 78 | ai_pm | Applied Materials India | [Product Owner (SAP RTR)](https://in.linkedin.com/jobs/view/product-owner-sap-rtr-at-applied-materials-india-4484393020) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
 | P1 | 78 | ai_pm | EliteRecruitments | [Product Owner - Pune](https://in.linkedin.com/jobs/view/product-owner-pune-at-eliterecruitments-4504994385) | Pune District, Maharashtra, India | 2026-12-24 | linkedin |
+| P1 | 78 | ai_pm | WapHire | [PPSL - Product Management - P4B (Experience : 6-9 yrs)](https://in.linkedin.com/jobs/view/ppsl-product-management-p4b-experience-6-9-yrs-at-waphire-4506179601) | Noida, Uttar Pradesh, India | 2026-12-24 | linkedin |
 | P1 | 78 | growth_strategy | Rastogi Narain & Co. Chartered Accountants | [Business Growth & Strategy Manager, SAMS-NOIDA](https://in.linkedin.com/jobs/view/business-growth-strategy-manager-sams-noida-at-rastogi-narain-co-chartered-accountants-4504982646) | Noida, Uttar Pradesh, India | 2026-12-24 | linkedin |
 | P1 | 78 | growth_strategy | outdoorfurnitures.in | [E-commerce & Digital Growth Manager](https://in.linkedin.com/jobs/view/e-commerce-digital-growth-manager-at-outdoorfurnitures-in-4504985822) | Gurugram, Haryana, India | 2026-12-24 | linkedin |
 | P1 | 78 | growth_strategy | JoVE | [Strategy Manager](https://in.linkedin.com/jobs/view/strategy-manager-at-jove-4504987859) | Bengaluru, Karnataka, India | 2026-12-24 | linkedin |
-| P1 | 78 | ai_pm | Playpower Labs | [Product Owner](https://jobs.ashbyhq.com/playpowerlabs/0d3f00c0-de86-40a9-9237-25f286fa4efa) | India / Remote / Indianapolis, IN, USA | 2026-12-23 | getro |
+| P1 | 78 | growth_strategy | Foodlink F&B Holdings India Ltd. | [Chief Strategy Officer](https://in.linkedin.com/jobs/view/chief-strategy-officer-at-foodlink-f-b-holdings-india-ltd-4504202921) | Mumbai, Maharashtra, India | 2026-12-24 | linkedin |
+| P1 | 78 | ai_pm | GoodSpace AI | [Founder office (Program manager )](https://in.linkedin.com/jobs/view/founder-office-program-manager-at-goodspace-ai-4504204106) | Gurugram, Haryana, India | 2026-12-24 | linkedin |
+| P1 | 78 | ai_pm | ASTRA by Czar Securities | [Product Manager](https://jobs.getastra.com/jobs/Careers/91259000012641163/Product-Manager?source=CareerSite) | Bengaluru, Karnataka, India | 2026-12-23 | getro |
+| P1 | 78 | ai_pm | Buildxpartners | [Product Manager](https://jobs.weekday.works/buildxpartners-product-manager) | Pune, Maharashtra, India, IN | 2026-12-23 | weekday |
+| P1 | 78 | ai_pm | Arcesium | [Product Lead (Fund & Investment Accounting)](https://job-boards.greenhouse.io/arcesiumllc/jobs/5332917007) | Bengaluru; Gurugram; Hyderabad | 2026-12-23 | greenhouse |
 | P1 | 78 | ai_pm | Paylocity | [Product Manager II](https://in.linkedin.com/jobs/view/product-manager-ii-at-paylocity-4505904246) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 78 | ai_pm | Foodhub | [Product Manager - POS & Restaurant Tech (AI-First)](https://in.linkedin.com/jobs/view/product-manager-pos-restaurant-tech-ai-first-at-foodhub-4505617320) | Chennai, Tamil Nadu, India | 2026-12-23 | linkedin |
+| P1 | 78 | ai_pm | N-able | [Product Manager - Asset Monitoring](https://in.linkedin.com/jobs/view/product-manager-asset-monitoring-at-n-able-4485831640) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 78 | ai_pm | PALMONAS | [Associate Product Manager](https://in.linkedin.com/jobs/view/associate-product-manager-at-palmonas-4503587091) | Pune District, Maharashtra, India | 2026-12-23 | linkedin |
 | P1 | 78 | ai_pm | SIP Academy India Pvt. Ltd., | [Assistant Product Manager](https://in.linkedin.com/jobs/view/assistant-product-manager-at-sip-academy-india-pvt-ltd-4505904798) | Chennai, Tamil Nadu, India | 2026-12-23 | linkedin |
 | P1 | 78 | ai_pm | JazzX AI | [Technical Product Manager, Commercial Lending](https://in.linkedin.com/jobs/view/technical-product-manager-commercial-lending-at-jazzx-ai-4503803298) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 78 | ai_pm | Myntra | [Product Manager 3](https://in.linkedin.com/jobs/view/product-manager-3-at-myntra-4497038532) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
-| P1 | 78 | ai_pm | N-able | [Product Manager - Asset Monitoring](https://in.linkedin.com/jobs/view/product-manager-asset-monitoring-at-n-able-4485831640) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 78 | ai_pm | 2Base Technologies | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-2base-technologies-4504658428) | Kochi, Kerala, India | 2026-12-23 | linkedin |
 | P1 | 78 | ai_pm | Philips | [Global Product Manager- Accelerators](https://in.linkedin.com/jobs/view/global-product-manager-accelerators-at-philips-4480225134) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 78 | growth_strategy | Recrew AI | [Founder's Office](https://in.linkedin.com/jobs/view/founder-s-office-at-recrew-ai-4505683926) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
-| P1 | 78 | growth_strategy | Airtribe | [Founder's Office (Full-time) (1-4 years)](https://in.linkedin.com/jobs/view/founder-s-office-full-time-1-4-years-at-airtribe-4504678492) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 78 | ai_pm | Time Hack Consulting | [Product Manager Affordability & Consumer Loans](https://jobs.weekday.works/time-hack-consulting-product-manager-affordability-%26-consumer-loans) | Bangalore | 2026-12-22 | weekday |
 | P1 | 78 | ai_pm | Google | [Product Manager, Google One, AI Upgrades](https://in.linkedin.com/jobs/view/product-manager-google-one-ai-upgrades-at-google-4496290716) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
 | P1 | 78 | ai_pm | Penguin Solutions | [Software Product Manager, ClusterWareAI](https://in.linkedin.com/jobs/view/software-product-manager-clusterwareai-at-penguin-solutions-4480947821) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
 | P1 | 78 | ai_pm | Innovapptive Inc | [Innovapptive - Product Manager - SaaS Domain](https://in.linkedin.com/jobs/view/innovapptive-product-manager-saas-domain-at-innovapptive-inc-4505120488) | Hyderabad, Telangana, India | 2026-12-22 | linkedin |
 | P1 | 78 | ai_pm | Razorpay | [Product Manager II](https://in.linkedin.com/jobs/view/product-manager-ii-at-razorpay-4504438417) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
 | P1 | 78 | ai_pm | ShareChat | [Associate Product Manager](https://in.linkedin.com/jobs/view/associate-product-manager-at-sharechat-4505467193) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
-| P1 | 78 | ai_pm | GIVA | [Product Manager, Data & AI](https://in.linkedin.com/jobs/view/product-manager-data-ai-at-giva-4505140872) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
+| P1 | 78 | ai_pm | XGDS (Xpress Global Delivery Services) | [Associate Technical Product Manager](https://in.linkedin.com/jobs/view/associate-technical-product-manager-at-xgds-xpress-global-delivery-services-4504426989) | Kochi, Kerala, India | 2026-12-22 | linkedin |
 | P1 | 78 | ai_pm | Cornerstone OnDemand | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-cornerstone-ondemand-4505160245) | Hyderabad, Telangana, India | 2026-12-22 | linkedin |
-| P1 | 78 | ai_pm | Google | [Product Manager, Agentic, Customer Engagement](https://in.linkedin.com/jobs/view/product-manager-agentic-customer-engagement-at-google-4504451809) | Hyderabad, Telangana, India | 2026-12-22 | linkedin |
-| P1 | 78 | ai_pm | CGI | [Builder Product Manager](https://in.linkedin.com/jobs/view/builder-product-manager-at-cgi-4496383050) | Hyderabad, Telangana, India | 2026-12-22 | linkedin |
-| P1 | 78 | growth_strategy | SEVEN FINCORP. | [FOUNDER'S OFFICE EXECUTIVE](https://in.linkedin.com/jobs/view/founder-s-office-executive-at-seven-fincorp-4503171714) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
-| P1 | 78 | growth_strategy | Ushree | [Founders office](https://in.linkedin.com/jobs/view/founders-office-at-ushree-4503536333) | Mumbai, Maharashtra, India | 2026-12-22 | linkedin |
-| P1 | 78 | growth_strategy | RagaAI Inc | [Founder's Office – Generalist & Product Manager](https://in.linkedin.com/jobs/view/founder-s-office-%E2%80%93-generalist-product-manager-at-ragaai-inc-4503143880) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
+| P1 | 78 | ai_pm | GIVA | [Product Manager, Data & AI](https://in.linkedin.com/jobs/view/product-manager-data-ai-at-giva-4505140872) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
 | P1 | 78 | ai_pm | Cheq | [Associate Product Manager](https://cheq.zohorecruit.in/jobs/Careers/83182000010167019/Associate-Product-Manager?source=CareerSite) | Bagalur, Karnataka, India | 2026-12-21 | getro |
 | P1 | 78 | ai_pm | Jigsaw | [Cybersecurity Product Manager](https://jobs.weekday.works/jigsaw-cybersecurity-product-manager) | Bengaluru, Karnataka, India, IN | 2026-12-21 | weekday |
 | P1 | 78 | ai_pm | Bureau | [Product Manager (RASP)](https://in.linkedin.com/jobs/view/product-manager-rasp-at-bureau-4504030919) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
@@ -101,16 +104,18 @@ Scanned **14,614** live postings from **16** sources → **281** passed every ga
 | P1 | 78 | ai_pm | OLX India | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-olx-india-4502858226) | Gurugram, Haryana, India | 2026-12-21 | linkedin |
 | P1 | 78 | ai_pm | Aspire | [Product Manager - StableCoin](https://in.linkedin.com/jobs/view/product-manager-stablecoin-at-aspire-4502843479) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
 | P1 | 78 | ai_pm | Scapia | [Associate Product Manager](https://in.linkedin.com/jobs/view/associate-product-manager-at-scapia-4503667793) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
+| P1 | 78 | ai_pm | super.money | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-super-money-4503359576) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
 | P1 | 78 | ai_pm | Astra Security | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-astra-security-4503683186) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
 | P1 | 78 | ai_pm | Merck Life Science | [Global Product Manager](https://in.linkedin.com/jobs/view/global-product-manager-at-merck-life-science-4504581296) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
-| P1 | 78 | growth_strategy | Gnani AI | [Founders Office- Growth](https://in.linkedin.com/jobs/view/founders-office-growth-at-gnani-ai-4503666509) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
 | P1 | 78 | ai_pm | Paisabazaar | [Associate Product Manager](https://in.linkedin.com/jobs/view/associate-product-manager-at-paisabazaar-4502865917) | Gurugram, Haryana, India | 2026-12-21 | linkedin |
 | P1 | 78 | ai_pm | AbhiBus | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-abhibus-4504592181) | Hyderabad, Telangana, India | 2026-12-21 | linkedin |
 | P1 | 78 | growth_strategy | Atlys | [Product Manager - Growth](https://in.linkedin.com/jobs/view/product-manager-growth-at-atlys-4503113568) | Delhi, Delhi, India | 2026-12-21 | linkedin |
 | P1 | 78 | ai_pm | noon | [Product Manager](https://in.linkedin.com/jobs/view/product-manager-at-noon-4504808015) | Gurugram, Haryana, India | 2026-12-21 | linkedin |
 | P1 | 78 | ai_pm | Ekshvaku Tech Innovations | [Product Manager - US Healthcare and Enterprise SAAS](https://in.linkedin.com/jobs/view/product-manager-us-healthcare-and-enterprise-saas-at-ekshvaku-tech-innovations-4504561620) | Hyderabad, Telangana, India | 2026-12-21 | linkedin |
+| P1 | 78 | ai_pm | Straive | [Product Manager _ Edtech](https://in.linkedin.com/jobs/view/product-manager-edtech-at-straive-4502870141) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
 | P1 | 78 | ai_pm | Weekday (YC W21) | [Product Manager Gen AI](https://in.linkedin.com/jobs/view/product-manager-gen-ai-at-weekday-yc-w21-4503108067) | Mumbai, Maharashtra, India | 2026-12-21 | linkedin |
 | P1 | 78 | growth_strategy | Voice Arena | [Founder's Office Associate](https://in.linkedin.com/jobs/view/founder-s-office-associate-at-voice-arena-4503630949) | Gurugram, Haryana, India | 2026-12-21 | linkedin |
+| P1 | 78 | growth_strategy | Gnani AI | [Founders Office- Growth](https://in.linkedin.com/jobs/view/founders-office-growth-at-gnani-ai-4503666509) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
 | P1 | 78 | ai_pm | Rempact | [Associate Product Manager](https://in.linkedin.com/jobs/view/associate-product-manager-at-rempact-4503602919) | Bengaluru, Karnataka, India | 2026-12-20 | linkedin |
 | P1 | 78 | ai_pm | IDFC FIRST Bank | [Product Manager - Customer Life Cycle, MSME](https://in.linkedin.com/jobs/view/product-manager-customer-life-cycle-msme-at-idfc-first-bank-4503628268) | Mumbai, Maharashtra, India | 2026-12-20 | linkedin |
 | P1 | 78 | ai_pm | Impelsys | [Product Manager (Pharmacovigilance Platform)](https://in.linkedin.com/jobs/view/product-manager-pharmacovigilance-platform-at-impelsys-4503620657) | Bengaluru, Karnataka, India | 2026-12-20 | linkedin |
@@ -122,7 +127,6 @@ Scanned **14,614** live postings from **16** sources → **281** passed every ga
 | P1 | 76 | growth_strategy | HighLevel | [Sr. Product Strategy & Growth Manager (Expansion)](https://jobs.lever.co/gohighlevel/96f8e219-1583-401d-825c-4acd6445b297) | India | 2026-12-21 | lever |
 | P1 | 76 | ai_pm | Impact Analytics | [Associate Product Manager](https://cutshort.io/job/Associate-Product-Manager-Bengaluru-Bangalore-Impact-Analytics-ejpSDbkK) | Bengaluru (Bangalore) | ? | cutshort |
 | P1 | 76 | ai_pm | Transact Bridge | [Product Manager](https://cutshort.io/job/Product-Manager-Bengaluru-Bangalore-Noida-Transact-Bridge-wBrzMtSw) | Bengaluru (Bangalore) / Noida | ? | cutshort |
-| P1 | 75 | growth_strategy | AtoZ Group Of Companies | [Operations Manager](https://unstop.com/jobs/operations-manager-atoz-group-of-companies-1884059) | New Delhi | 2026-12-23 | unstop |
 | P1 | 75 | growth_strategy | Gunjan Sharma | [Operations Manager Events](https://jobs.weekday.works/gunjan-sharma-operations-manager-events) | Noida, Mumbai, Maharashtra, India, IN, Delhi | 2026-12-18 | weekday |
 | P1 | 75 | ai_pm | Buildxpartners | [Program Manager](https://jobs.weekday.works/buildxpartners-program-manager) | Bengaluru, Pune, Mumbai | 2026-12-15 | weekday |
 | P1 | 75 | growth_strategy | CRED | [CRED store- growth and traffic](https://jobs.lever.co/cred/d35908c1-4a6f-409b-9312-75acb103d83d) | bengaluru | 2026-12-15 | lever |
@@ -139,11 +143,17 @@ Scanned **14,614** live postings from **16** sources → **281** passed every ga
 | P1 | 74 | growth_strategy | ElevenLabs | [Deployment Strategist Lead - India](https://jobs.ashbyhq.com/ElevenLabs/6b5a902d-49ea-4fa9-ab67-d6e88c361695) | India | 2026-12-15 | ashby |
 | P1 | 74 | ai_pm | Habuild | [Product Manager 2 (GenAI)](https://cutshort.io/job/Product-Manager-2-GenAI-Bengaluru-Bangalore-habuild-frZwcMtR) | Bengaluru (Bangalore) | ? | cutshort |
 | P1 | 74 | ai_pm | TalentXO | [Forward Deployed Product Manager](https://cutshort.io/job/Forward-Deployed-Product-Manager-Gurugram-Bengaluru-Bangalore-TalentXO-Iex5kp8m) | Gurugram / Bengaluru (Bangalore) | ? | cutshort |
-| P1 | 73 | ai_pm | AEREO | [Senior Product Manager (QC09100)](https://hire.aereonauts.aereo.io/company_career/42WZnpLOfxnmc69CqwQxDAg848lvAN6T4p0Hgp30LjQ=) | Bengaluru, Karnataka, India | 2026-12-25 | getro |
+| P1 | 73 | ai_pm | AEREO | [Senior Product Manager (QC09100)](https://hire.aereonauts.aereo.io/company_career/qQvGnH6yFzWaEiSDIajNl8254xIfMeEItRummJ3w1EM=) | Bengaluru, Karnataka, India | 2026-12-26 | getro |
+| P1 | 73 | ai_pm | Kissht | [Senior Product Manager - B2C](https://in.linkedin.com/jobs/view/senior-product-manager-b2c-at-kissht-4506384691) | Mumbai, Maharashtra, India | 2026-12-26 | linkedin |
+| P1 | 73 | ai_pm | Arcadia | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-arcadia-4472635594) | Chennai, Tamil Nadu, India | 2026-12-26 | linkedin |
+| P1 | 73 | ai_pm | GE Vernova | [Senior Product Manager - AI](https://in.linkedin.com/jobs/view/senior-product-manager-ai-at-ge-vernova-4489598791) | Bengaluru, Karnataka, India | 2026-12-26 | linkedin |
+| P1 | 73 | ai_pm | Google | [Senior Product Manager, Google Pay](https://in.linkedin.com/jobs/view/senior-product-manager-google-pay-at-google-4497544553) | Hyderabad, Telangana, India | 2026-12-26 | linkedin |
+| P1 | 73 | ai_pm | Arctic Wolf | [Senior Product Manager - Managed Detection Response(MDR)](https://in.linkedin.com/jobs/view/senior-product-manager-managed-detection-response-mdr-at-arctic-wolf-4488664275) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
 | P1 | 73 | ai_pm | Sabre | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-sabre-4489200668) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
 | P1 | 73 | ai_pm | Everpure | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-everpure-4489019132) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
+| P1 | 73 | ai_pm | NIELSEN | [Senior Product Manager I](https://in.linkedin.com/jobs/view/senior-product-manager-i-at-nielsen-4495789789) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
+| P1 | 73 | ai_pm | Sumo Logic | [Senior Product Manager I](https://in.linkedin.com/jobs/view/senior-product-manager-i-at-sumo-logic-4495788226) | Bengaluru, Karnataka, India | 2026-12-25 | linkedin |
 | P1 | 73 | ai_pm | Microsoft | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-microsoft-4498187009) | Hyderabad, Telangana, India | 2026-12-25 | linkedin |
-| P1 | 73 | ai_pm | Sumo Logic | [Senior Product Manager I](https://in.linkedin.com/jobs/view/senior-product-manager-i-at-sumo-logic-4495773931) | Noida, Uttar Pradesh, India | 2026-12-25 | linkedin |
 | P1 | 73 | ai_pm | Smartsheet | [Sr. Product Manager I](https://in.linkedin.com/jobs/view/sr-product-manager-i-at-smartsheet-4496975972) | Bengaluru East, Karnataka, India | 2026-12-24 | linkedin |
 | P1 | 73 | ai_pm | Cloudwick | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-cloudwick-4504976789) | Bengaluru, Karnataka, India | 2026-12-24 | linkedin |
 | P1 | 73 | ai_pm | NIELSEN | [Senior Product Manager, Sports Products](https://in.linkedin.com/jobs/view/senior-product-manager-sports-products-at-nielsen-4495482158) | Bengaluru, Karnataka, India | 2026-12-24 | linkedin |
@@ -151,33 +161,28 @@ Scanned **14,614** live postings from **16** sources → **281** passed every ga
 | P1 | 73 | ai_pm | Meesho | [Senior Product Manager - Data & Analytics Platform](https://in.linkedin.com/jobs/view/senior-product-manager-data-analytics-platform-at-meesho-4472705896) | Bengaluru, Karnataka, India | 2026-12-24 | linkedin |
 | P1 | 73 | ai_pm | WhiteCrow Research | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-whitecrow-research-4506186229) | Bengaluru, Karnataka, India | 2026-12-24 | linkedin |
 | P1 | 73 | ai_pm | JLL | [Lead Product Manager — ProHance](https://in.linkedin.com/jobs/view/lead-product-manager-%E2%80%94-prohance-at-jll-4506309151) | Hyderabad, Telangana, India | 2026-12-24 | linkedin |
-| P1 | 73 | ai_pm | Reltio | [Senior Product Manager](https://boards.greenhouse.io/reltio/jobs/6304197004) | Bengaluru, Karnataka, India | 2026-12-23 | getro |
+| P1 | 73 | ai_pm | Playpower Labs | [Product Owner](https://jobs.ashbyhq.com/playpowerlabs/0d3f00c0-de86-40a9-9237-25f286fa4efa) | India / Remote / Indianapolis, IN, USA | 2026-12-23 | getro |
 | P1 | 73 | ai_pm | Quest Global | [Product Owner](https://in.linkedin.com/jobs/view/product-owner-at-quest-global-4504648581) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 73 | ai_pm | Finonyx Software Solutions Pvt Ltd | [Product Owner - Core Banking Platforms](https://in.linkedin.com/jobs/view/product-owner-core-banking-platforms-at-finonyx-software-solutions-pvt-ltd-4505499301) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
+| P1 | 73 | ai_pm | Solventum | [Product Owner](https://in.linkedin.com/jobs/view/product-owner-at-solventum-4496775322) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 73 | growth_strategy | Krayr Solutions | [Manager – Strategy, Project Management & NPD (Pharma)](https://in.linkedin.com/jobs/view/manager-%E2%80%93-strategy-project-management-npd-pharma-%C2%A0-at-krayr-solutions-4505618494) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
+| P1 | 73 | growth_strategy | Uplers | [Growth and Partnership](https://in.linkedin.com/jobs/view/growth-and-partnership-at-uplers-4505934729) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 73 | ai_pm | geidea | [CP Product Owner](https://in.linkedin.com/jobs/view/cp-product-owner-at-geidea-4505439302) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
 | P1 | 73 | growth_strategy | Bristol Myers Squibb | [Business Analyst, Product Management](https://in.linkedin.com/jobs/view/business-analyst-product-management-at-bristol-myers-squibb-4505123360) | Hyderabad, Telangana, India | 2026-12-22 | linkedin |
 | P1 | 73 | ai_pm | Crowe Capabilities Center – India | [Product Owner](https://in.linkedin.com/jobs/view/product-owner-at-crowe-capabilities-center-%E2%80%93-india-4503185097) | Hyderabad, Telangana, India | 2026-12-22 | linkedin |
 | P1 | 73 | ai_pm | iVoyant | [Product Owner](https://in.linkedin.com/jobs/view/product-owner-at-ivoyant-4504412475) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
 | P1 | 73 | ai_pm | Emerson | [Salesforce Lifecycle Services Product Owner](https://in.linkedin.com/jobs/view/salesforce-lifecycle-services-product-owner-at-emerson-4505187378) | Chandigarh, Chandigarh, India | 2026-12-22 | linkedin |
-| P1 | 73 | ai_pm | Digile | [Gainsight Product Owner (APAC)](https://in.linkedin.com/jobs/view/gainsight-product-owner-apac-at-digile-4494516936) | Panna, Madhya Pradesh, India | 2026-12-22 | linkedin |
 | P1 | 73 | ai_pm | Volvo Construction Equipment | [Specialist Embedded SW. Product Owner](https://in.linkedin.com/jobs/view/specialist-embedded-sw-product-owner-at-volvo-construction-equipment-4496329857) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
 | P1 | 73 | growth_strategy | MixMatch | [Product & Growth Manager - Inneram (Innovfix)](https://in.linkedin.com/jobs/view/product-growth-manager-inneram-innovfix-at-mixmatch-4504437463) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
-| P1 | 73 | growth_strategy | Adopt AI | [Growth](https://in.linkedin.com/jobs/view/growth-at-adopt-ai-4504600448) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
 | P1 | 73 | growth_strategy | Pocket FM | [Growth Manager](https://in.linkedin.com/jobs/view/growth-manager-at-pocket-fm-4503164443) | Bangalore Urban, Karnataka, India | 2026-12-22 | linkedin |
-| P1 | 73 | growth_strategy | QR TIGER - QR Code Generator | [Growth Manager](https://in.linkedin.com/jobs/view/growth-manager-at-qr-tiger-qr-code-generator-4504436154) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
 | P1 | 73 | growth_strategy | Stimuli | [D2C Growth & Category Manager - Perfumes](https://in.linkedin.com/jobs/view/d2c-growth-category-manager-perfumes-at-stimuli-4502925925) | New Delhi, Delhi, India | 2026-12-22 | linkedin |
 | P1 | 73 | growth_strategy | JioSaavn | [Deputy Manager/ Growth Manager, Revenue & Subscription Retention](https://in.linkedin.com/jobs/view/deputy-manager-growth-manager-revenue-subscription-retention-at-jiosaavn-4505404402) | Navi Mumbai, Maharashtra, India | 2026-12-22 | linkedin |
 | P1 | 73 | ai_pm | Opus Technologies | [Product Owner/Manager - AI](https://in.linkedin.com/jobs/view/product-owner-manager-ai-at-opus-technologies-4505173878) | Pune District, Maharashtra, India | 2026-12-22 | linkedin |
+| P1 | 73 | growth_strategy | Adopt AI | [Growth](https://in.linkedin.com/jobs/view/growth-at-adopt-ai-4504600448) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
 | P1 | 73 | growth_strategy | Swiggy | [Growth Manager](https://jobs.smartrecruiters.com/SWIGGY/6000000001665639) | Firozabad, Uttar Pradesh, India | 2026-12-21 | getro |
 | P1 | 73 | ai_pm | Societe Generale Global Solution Centre | [Product Owner-MS Proxy PO](https://in.linkedin.com/jobs/view/product-owner-ms-proxy-po-at-societe-generale-global-solution-centre-4474336396) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
-| P1 | 73 | growth_strategy | The 1970 Shop | [Growth Manager](https://in.linkedin.com/jobs/view/growth-manager-at-the-1970-shop-4503674532) | New Delhi, Delhi, India | 2026-12-21 | linkedin |
 | P1 | 73 | ai_pm | Serrala | [Product Owner - 3283](https://in.linkedin.com/jobs/view/product-owner-3283-at-serrala-4488143373) | Pune District, Maharashtra, India | 2026-12-20 | linkedin |
-| P1 | 73 | growth_strategy | Meragi | [Strategy & Growth Manager](https://meragi.keka.com/careers/jobdetails/174765) | Bengaluru, Karnataka, India | 2026-12-19 | getro |
-| P1 | 73 | ai_pm | MakeMyTrip | [Associate Product Manager](https://in.linkedin.com/jobs/view/associate-product-manager-at-makemytrip-4504340056) | Bengaluru, Karnataka, India | 2026-12-19 | linkedin |
 | P1 | 73 | ai_pm | TELUS Digital | [Product Manager AI](https://in.linkedin.com/jobs/view/product-manager-ai-at-telus-digital-4416629958) | Bengaluru, Karnataka, India | 2026-12-19 | linkedin |
-| P1 | 73 | ai_pm | CreditSea | [Associate Product Manager (Repayments & Collections)](https://in.linkedin.com/jobs/view/associate-product-manager-repayments-collections-at-creditsea-4504327503) | Raipur, Chhattisgarh, India | 2026-12-19 | linkedin |
-| P1 | 73 | ai_pm | Westernacher Consulting | [Technical Product Manager](https://in.linkedin.com/jobs/view/technical-product-manager-at-westernacher-consulting-4503338218) | Bengaluru East, Karnataka, India | 2026-12-19 | linkedin |
 | P1 | 73 | ai_pm | Spotnana Technology | [Product Manager II](https://www.spotnana.com/careers/careers-listing/careers-listing-detail/?gem_jid=am9icG9zdDrQWWCctYTjIr618uZTKupr) | Bengaluru, Karnataka, India | 2026-12-18 | getro |
 | P1 | 73 | ai_pm | Haber | [Associate Product Manager](https://in.linkedin.com/jobs/view/associate-product-manager-at-haber-4503948229) | Pune, Maharashtra, India | 2026-12-18 | getro |
 | P1 | 73 | growth_strategy | Viven | [Product Manager, Growth](https://careers.viven.ai/careers/job/1133916809224) | Bengaluru, Karnataka, India | 2026-12-17 | getro |
@@ -193,6 +198,7 @@ Scanned **14,614** live postings from **16** sources → **281** passed every ga
 | P1 | 71 | growth_strategy | Perfect Ventures | [Founder's Office Associate](https://in.linkedin.com/jobs/view/founder-s-office-associate-at-perfect-ventures-4504200002) | Greater Delhi Area | 2026-12-24 | linkedin |
 | P1 | 71 | ai_pm | TrueFoundry | [Senior Forward Deployed Engineer - EO](https://app.careerpuck.com/job-board/truefoundry/job/5517909008?gh_jid=5517909008) | Bengaluru, India (Hybrid) | 2026-12-21 | greenhouse |
 | P1 | 71 | growth_strategy | HighLevel | [Sr. Product Strategy & Growth Manager (Strategic Initiatives)](https://jobs.lever.co/gohighlevel/97915cb2-38ec-43ed-8936-4fd74c9086b9) | India | 2026-12-18 | lever |
+| P1 | 70 | growth_strategy | AtoZ Group Of Companies | [Operations Manager](https://unstop.com/jobs/operations-manager-atoz-group-of-companies-1884059) | New Delhi | 2026-12-23 | unstop |
 | P1 | 70 | growth_strategy | Weekday Partner Network | [Founding GTM](https://jobs.weekday.works/weekday-partner-network-founding-gtm-j7k1u4) | Bangalore | 2026-12-15 | weekday |
 | P1 | 70 | ai_pm | RecRoots | [Senior Product Manager](https://jobs.weekday.works/recroots-senior-product-manager) | Bengaluru | 2026-12-14 | weekday |
 | P1 | 70 | growth_strategy | YourDOST | [Product Analyst](https://cutshort.io/job/Product-Analyst-HSR-Layout-Bangalore-YourDOST-MXpt7Uij) | HSR Layout, Bangalore | ? | cutshort |
@@ -200,16 +206,17 @@ Scanned **14,614** live postings from **16** sources → **281** passed every ga
 | P1 | 69 | ai_pm | Broadcom | [Solutions Engineer Management (India, Bangalore, Remote)](https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438) | Asia | 2026-12-22 | remoteok |
 | P1 | 69 | growth_strategy | Jobtrix | [Marketing, Content & Growth Executive](https://unstop.com/jobs/marketing-content-growth-executive-jobtrix-1865638) | Ahmedabad, Delhi | 2026-12-15 | unstop |
 | P1 | 69 | ai_pm | Asha Health (YC F24) | [Senior Product Manager, AI](https://cutshort.io/job/Senior-Product-Manager-AI-Bengaluru-Bangalore-Asha-Health-YC-F24--ZgeQIcht) | Bengaluru (Bangalore) | ? | cutshort |
+| P1 | 68 | ai_pm | D. E. Shaw India Private Limited | [Lead, Product Management (Human Capital Products)](https://in.linkedin.com/jobs/view/lead-product-management-human-capital-products-at-d-e-shaw-india-private-limited-4433839439) | Bengaluru, Karnataka, India | 2026-12-26 | linkedin |
 | P1 | 68 | ai_pm | PUMA Group | [Senior Product Owner – Customer Service Technology](https://in.linkedin.com/jobs/view/senior-product-owner-%E2%80%93-customer-service-technology-at-puma-group-4489957740) | Pune Division, Maharashtra, India | 2026-12-25 | linkedin |
 | P1 | 68 | growth_strategy | Q2 | [Lead Business Analyst - Money Movement](https://in.linkedin.com/jobs/view/lead-business-analyst-money-movement-at-q2-4495190107) | Bengaluru, Karnataka, India | 2026-12-24 | linkedin |
 | P1 | 68 | ai_pm | SAP | [Senior Product Management Specialist](https://in.linkedin.com/jobs/view/senior-product-management-specialist-at-sap-4495703664) | Bengaluru, Karnataka, India | 2026-12-24 | linkedin |
+| P1 | 68 | ai_pm | Reltio | [Senior Product Manager](https://boards.greenhouse.io/reltio/jobs/6304197004) | Bengaluru, Karnataka, India | 2026-12-23 | getro |
 | P1 | 68 | ai_pm | HYCU, Inc. | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-hycu-inc-4503816937) | Greater Bengaluru Area | 2026-12-23 | linkedin |
 | P1 | 68 | ai_pm | Dozee | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-dozee-4505933867) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
-| P1 | 68 | ai_pm | LogiNext | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-loginext-4098519687) | Mumbai, Maharashtra, India | 2026-12-23 | linkedin |
+| P1 | 68 | ai_pm | Guidewire Software | [Sr. Product Manager [App Platform]](https://in.linkedin.com/jobs/view/sr-product-manager-app-platform-at-guidewire-software-4505940087) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 68 | ai_pm | Amazon | [Sr. Product Manager - Tech, Sponsored Ads (Emerging Markets)](https://in.linkedin.com/jobs/view/sr-product-manager-tech-sponsored-ads-emerging-markets-at-amazon-4505994265) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 68 | ai_pm | Mumzworld.com | [Senior Product Manager – Data](https://in.linkedin.com/jobs/view/senior-product-manager-%E2%80%93-data-at-mumzworld-com-4503847579) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 68 | ai_pm | Responsive | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-responsive-4504656198) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
-| P1 | 68 | ai_pm | Guidewire Software | [Sr. Product Manager [App Platform]](https://in.linkedin.com/jobs/view/sr-product-manager-app-platform-at-guidewire-software-4505940087) | Bengaluru, Karnataka, India | 2026-12-23 | linkedin |
 | P1 | 68 | ai_pm | Tilt | [Lead Product Manager - NIRA](https://in.linkedin.com/jobs/view/lead-product-manager-nira-at-tilt-4489437981) | Greater Bengaluru Area | 2026-12-23 | linkedin |
 | P1 | 68 | ai_pm | Nutanix | [Senior Product Manager - AI Infrastructure Management](https://in.linkedin.com/jobs/view/senior-product-manager-ai-infrastructure-management-at-nutanix-4496605692) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
 | P1 | 68 | ai_pm | Amazon | [Senior Product Manager, Tech, Amazon Now](https://in.linkedin.com/jobs/view/senior-product-manager-tech-amazon-now-at-amazon-4505438834) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
@@ -218,7 +225,6 @@ Scanned **14,614** live postings from **16** sources → **281** passed every ga
 | P1 | 68 | ai_pm | Bright Money | [Senior Product Manager [ Frontend ]](https://in.linkedin.com/jobs/view/senior-product-manager-frontend-at-bright-money-4505155647) | Bengaluru, Karnataka, India | 2026-12-22 | linkedin |
 | P1 | 68 | ai_pm | QAD | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-qad-4417308171) | Pune Division, Maharashtra, India | 2026-12-22 | linkedin |
 | P1 | 68 | ai_pm | IDFC FIRST Bank | [Lead Product Manager - Gen AI](https://in.linkedin.com/jobs/view/lead-product-manager-gen-ai-at-idfc-first-bank-4504413489) | Mumbai, Maharashtra, India | 2026-12-22 | linkedin |
-| P1 | 68 | ai_pm | Uplers | [Senior Product Manager, Ether](https://in.linkedin.com/jobs/view/senior-product-manager-ether-at-uplers-4505405815) | Gurugram, Haryana, India | 2026-12-22 | linkedin |
 | P1 | 68 | ai_pm | Google | [Senior Product Manager, Merchant Foundations](https://in.linkedin.com/jobs/view/senior-product-manager-merchant-foundations-at-google-4503662364) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
 | P1 | 68 | ai_pm | Ubiqedge | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-ubiqedge-4503664608) | Mumbai, Maharashtra, India | 2026-12-21 | linkedin |
 | P1 | 68 | ai_pm | Pine Labs | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-pine-labs-4502875849) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
@@ -227,12 +233,12 @@ Scanned **14,614** live postings from **16** sources → **281** passed every ga
 | P1 | 68 | ai_pm | Cvent | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-cvent-4504027001) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
 | P1 | 68 | ai_pm | Verint | [Sr. Product Manager](https://in.linkedin.com/jobs/view/sr-product-manager-at-verint-4502884619) | Greater Bengaluru Area | 2026-12-21 | linkedin |
 | P1 | 68 | ai_pm | UKG | [Lead Product Manager](https://in.linkedin.com/jobs/view/lead-product-manager-at-ukg-4504042450) | Noida, Uttar Pradesh, India | 2026-12-21 | linkedin |
+| P1 | 68 | ai_pm | Clearwater Analytics | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-clearwater-analytics-4443878376) | Noida, Uttar Pradesh, India | 2026-12-21 | linkedin |
 | P1 | 68 | ai_pm | Voicegain | [Lead Product Manager](https://in.linkedin.com/jobs/view/lead-product-manager-at-voicegain-4503656349) | Bengaluru, Karnataka, India | 2026-12-21 | linkedin |
 | P1 | 68 | ai_pm | ICICI Lombard | [Senior Product Manager - ILTC](https://in.linkedin.com/jobs/view/senior-product-manager-iltc-at-icici-lombard-4504565074) | Mumbai, Maharashtra, India | 2026-12-21 | linkedin |
+| P1 | 68 | ai_pm | Duck Creek Technologies | [Senior Product Manager, Agentic Application](https://in.linkedin.com/jobs/view/senior-product-manager-agentic-application-at-duck-creek-technologies-4470165775) | Bengaluru, Karnataka, India | 2026-12-20 | linkedin |
 | P1 | 68 | ai_pm | Cornerstone OnDemand | [Senior Product Manager](https://in.linkedin.com/jobs/view/senior-product-manager-at-cornerstone-ondemand-4504535281) | Hyderabad, Telangana, India | 2026-12-20 | linkedin |
-| P1 | 68 | ai_pm | DIAGEO India | [PAM - Product Owner - Identity and Access Management](https://in.linkedin.com/jobs/view/pam-product-owner-identity-and-access-management-at-diageo-india-4495595972) | Bengaluru, Karnataka, India | 2026-12-19 | linkedin |
-| P1 | 68 | growth_strategy | TECHADEMY | [Growth Manager](https://in.linkedin.com/jobs/view/growth-manager-at-techademy-4504336417) | Bengaluru, Karnataka, India | 2026-12-19 | linkedin |
-| P1 | 68 | ai_pm | State Street | [Technical Product Manager - Platform UI, Officer](https://statestreet.wd1.myworkdayjobs.com/Global/job/Hyderabad-India/Technical-Product-Manager---Platform-UI--Officer_R-801050) | Hyderabad, India | ? | workday |
+| P1 | 68 | growth_strategy | Meragi | [Strategy & Growth Manager](https://meragi.keka.com/careers/jobdetails/174765) | Bengaluru, Karnataka, India | 2026-12-19 | getro |
 | P1 | 68 | ai_pm | JK Technosoft Ltd | [Product Manager - AI/GenAI](https://cutshort.io/job/Product-Manager-AI-GenAI-Bengaluru-Bangalore-JK-Technosoft-Ltd-nt1hEXBD) | Bengaluru (Bangalore) | ? | cutshort |
 | P1 | 68 | ai_pm | LeadSquared | [Senior Product Manager](https://cutshort.io/job/Senior-Product-Manager-Bengaluru-Bangalore-Right-Hire-B8SgxlJU) | Bengaluru (Bangalore) | ? | cutshort |
 | P1 | 68 | ai_pm | Staffnixcom | [Ex-Sprinklr Forward Deployed Product Manager | Product Manager |](https://cutshort.io/job/Ex-Sprinklr-Forward-Deployed-Product-Manager-Product-Manager-Gurugram-Bengaluru-Bangalore-Staffnixcom-fRggkQTG) | Gurugram / Bengaluru (Bangalore) | ? | cutshort |
@@ -250,21 +256,21 @@ P2 roles are in [`jobs.csv`](jobs.csv).
 
 | Source | Scanned | Kept |
 |---|---|---|
-| ats | 10,899 | 28 |
-| getro | 1,130 | 19 |
-| weworkremotely | 1,032 | 2 |
-| linkedin | 275 | 154 |
-| unstop | 236 | 10 |
-| jobicy | 221 | 0 |
+| ats | 10,892 | 27 |
+| getro | 1,135 | 18 |
+| weworkremotely | 1,042 | 2 |
+| linkedin | 280 | 156 |
+| unstop | 231 | 10 |
+| jobicy | 207 | 0 |
 | hn_whoishiring | 200 | 0 |
 | himalayas | 188 | 0 |
-| yc | 170 | 2 |
+| yc | 169 | 2 |
 | remoteok | 100 | 2 |
 | cutshort | 50 | 43 |
+| arbeitnow | 38 | 0 |
 | weekday | 37 | 21 |
 | workingnomads | 36 | 0 |
-| arbeitnow | 28 | 0 |
-| remotive | 12 | 0 |
+| remotive | 11 | 0 |
 | remoterocketship | 0 | 0 |
 
 </details>
@@ -277,6 +283,6 @@ P2 roles are in [`jobs.csv`](jobs.csv).
 - jobgether: Expecting value: line 1 column 1 (char 0)
 - themuse: Expecting value: line 1 column 1 (char 0)
 - instahyre: Expecting value: line 1 column 1 (char 0)
-- consider: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+- consider: HTTPSConnectionPool(host='jobs.kleinerperkins.com', port=443): Read timed out. (read timeout=30)
 
 </details>
